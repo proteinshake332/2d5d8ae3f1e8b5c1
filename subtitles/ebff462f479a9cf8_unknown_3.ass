@@ -1,0 +1,220 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:24.19,0:00:25.73,Default,,0,0,0,,Wala ring laman 'to.
+Dialogue: 0,0:00:29.85,0:00:33.06,Default,,0,0,0,,Maghanap pa tayo.\NBaka may pagkain pa sa likod.
+Dialogue: 0,0:00:46.48,0:00:47.61,Default,,0,0,0,,Sobrang dilim.
+Dialogue: 0,0:00:49.02,0:00:49.94,Default,,0,0,0,,Anna!
+Dialogue: 0,0:00:50.44,0:00:51.69,Default,,0,0,0,,Salamat!
+Dialogue: 0,0:00:52.19,0:00:55.07,Default,,0,0,0,,Hindi ka lang cute. Maalalahanin ka pa.
+Dialogue: 0,0:00:55.69,0:00:58.02,Default,,0,0,0,,Kung mayaman lang ako.
+Dialogue: 0,0:00:58.10,0:01:02.06,Default,,0,0,0,,Gagawa ako ng key chain\Nna kahugis mo at ipapamigay ko ito.
+Dialogue: 0,0:01:02.15,0:01:04.28,Default,,0,0,0,,Daliri!
+Dialogue: 0,0:02:38.77,0:02:41.48,Default,,0,0,0,,Daliri!
+Dialogue: 0,0:02:42.40,0:02:43.23,Default,,0,0,0,,Anna!
+Dialogue: 0,0:02:45.77,0:02:46.98,Default,,0,0,0,,Takbo!
+Dialogue: 0,0:02:47.60,0:02:51.39,Default,,0,0,0,,Grabe, napakaraming daliri no'n!
+Dialogue: 0,0:02:51.48,0:02:53.31,Default,,0,0,0,,Daliri!
+Dialogue: 0,0:02:55.02,0:02:57.27,Default,,0,0,0,,Harangan mo ang dadaanan niya.
+Dialogue: 0,0:03:07.31,0:03:08.27,Default,,0,0,0,,Daliri!
+Dialogue: 0,0:03:09.31,0:03:11.85,Default,,0,0,0,,Nakakandado ang pinto! Anna, tulong!
+Dialogue: 0,0:03:20.69,0:03:21.77,Default,,0,0,0,,Naipit ang daliri.
+Dialogue: 0,0:03:25.60,0:03:26.93,Default,,0,0,0,,Muntik na tayo.
+Dialogue: 0,0:03:44.40,0:03:49.15,Default,,0,0,0,,{\an8}DAEMON HAZARD ZONE FROM THIS POINT
+Dialogue: 0,0:03:59.98,0:04:01.15,Default,,0,0,0,,Anna!
+Dialogue: 0,0:04:08.52,0:04:12.35,Default,,0,0,0,,Mabuti na lang\Nat may itinago tayong apoy kahapon.
+Dialogue: 0,0:04:14.23,0:04:15.98,Default,,0,0,0,,Ang sarap ng init.
+Dialogue: 0,0:04:20.06,0:04:23.02,Default,,0,0,0,,Parang nasa bahay lang ako.
+Dialogue: 0,0:04:23.69,0:04:26.82,Default,,0,0,0,,Baka dahil sa pagtago mo\Nng katawan ni mama.
+Dialogue: 0,0:04:27.40,0:04:28.40,Default,,0,0,0,,Anna.
+Dialogue: 0,0:04:44.73,0:04:45.94,Default,,0,0,0,,Anna.
+Dialogue: 0,0:04:47.35,0:04:50.06,Default,,0,0,0,,Gumawa ako ng fan club para sa 'yo.
+Dialogue: 0,0:05:02.44,0:05:05.77,Default,,0,0,0,,Naligaw ka ba? Nasaan ang magulang mo?
+Dialogue: 0,0:05:06.65,0:05:09.19,Default,,0,0,0,,Nagsasalitang daemon?
+Dialogue: 0,0:05:09.69,0:05:11.52,Default,,0,0,0,,Kalma. 'Yong collar 'yon.
+Dialogue: 0,0:05:12.02,0:05:15.10,Default,,0,0,0,,- Collar?\N- Mayroon itong kamera at speaker.
+Dialogue: 0,0:05:15.85,0:05:17.06,Default,,0,0,0,,Sino ka?
+Dialogue: 0,0:05:17.85,0:05:20.56,Default,,0,0,0,,Sinundan ko kung saan galing 'yong usok.
+Dialogue: 0,0:05:21.15,0:05:24.15,Default,,0,0,0,,Balloon daemon ito. Siya si Baron.
+Dialogue: 0,0:05:24.23,0:05:25.36,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:05:30.35,0:05:31.35,Default,,0,0,0,,Sandali!
+Dialogue: 0,0:05:44.44,0:05:46.07,Default,,0,0,0,,Ang laki ng trak.
+Dialogue: 0,0:05:50.90,0:05:52.73,Default,,0,0,0,,Pasensiya na kung nagulat kita.
+Dialogue: 0,0:05:54.02,0:05:55.77,Default,,0,0,0,,Ikaw 'yong nagsasalita.
+Dialogue: 0,0:05:56.48,0:05:59.06,Default,,0,0,0,,Ako si Uraga, isang daemon user.
+Dialogue: 0,0:05:59.56,0:06:01.06,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:06:04.15,0:06:05.73,Default,,0,0,0,,Daemon mo ba 'yan?
+Dialogue: 0,0:06:05.81,0:06:08.14,Default,,0,0,0,,Hoy, Uraga, ano'ng nakita mo?
+Dialogue: 0,0:06:08.23,0:06:10.90,Default,,0,0,0,,Bata, mukhang nagka-camping siya rito.
+Dialogue: 0,0:06:12.02,0:06:13.23,Default,,0,0,0,,Bata 'kamo?
+Dialogue: 0,0:06:13.73,0:06:15.31,Default,,0,0,0,,Ano'ng ginagawa niya rito?
+Dialogue: 0,0:06:15.40,0:06:17.11,Default,,0,0,0,,Naligaw ba siya?
+Dialogue: 0,0:06:17.19,0:06:18.57,Default,,0,0,0,,May daemon siya!
+Dialogue: 0,0:06:19.15,0:06:21.78,Default,,0,0,0,,Hoy bata, bakit ka nandito?
+Dialogue: 0,0:06:22.31,0:06:25.19,Default,,0,0,0,,May pupuntahan ako.
+Dialogue: 0,0:06:25.27,0:06:26.44,Default,,0,0,0,,May pupuntahan ka?
+Dialogue: 0,0:06:27.02,0:06:30.19,Default,,0,0,0,,Ikaw lang mag-isa?\NBaka kainin ka ng daemon!
+Dialogue: 0,0:06:30.27,0:06:35.40,Default,,0,0,0,,- Uy, boss, kalma ka lang.\N- Halika. Di ka naming puwedeng iwan dito.
+Dialogue: 0,0:06:36.23,0:06:37.27,Default,,0,0,0,,Pero…
+Dialogue: 0,0:06:37.35,0:06:39.60,Default,,0,0,0,,Saan ka ba papunta?
+Dialogue: 0,0:06:40.60,0:06:41.56,Default,,0,0,0,,Sa kanluran.
+Dialogue: 0,0:06:42.40,0:06:43.94,Default,,0,0,0,,Tamang-tama.
+Dialogue: 0,0:06:44.02,0:06:46.02,Default,,0,0,0,,Pakanluran din kami.
+Dialogue: 0,0:06:48.02,0:06:49.77,Default,,0,0,0,,- Ano'ng gagawin natin?\N- Anna.
+Dialogue: 0,0:06:49.85,0:06:51.64,Default,,0,0,0,,Sumakay ka na.
+Dialogue: 0,0:06:52.35,0:06:53.93,Default,,0,0,0,,Salamat po.
+Dialogue: 0,0:06:54.65,0:06:55.61,Default,,0,0,0,,Anna!
+Dialogue: 0,0:07:01.02,0:07:02.90,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:07:02.98,0:07:04.31,Default,,0,0,0,,- Baron!\N- Balloon.
+Dialogue: 0,0:07:07.35,0:07:09.77,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:07:21.85,0:07:24.73,Default,,0,0,0,,- Nagugutom ka ba?\N- Salamat.
+Dialogue: 0,0:07:27.02,0:07:29.44,Default,,0,0,0,,Ang sarap nito.
+Dialogue: 0,0:07:30.69,0:07:32.77,Default,,0,0,0,,Ako si Inou. Nice to meet you.
+Dialogue: 0,0:07:33.27,0:07:35.10,Default,,0,0,0,,Siya naman si Mr. Takeda.
+Dialogue: 0,0:07:35.60,0:07:38.43,Default,,0,0,0,,Ano'ng ibinibiyahe ninyo?
+Dialogue: 0,0:07:39.02,0:07:40.90,Default,,0,0,0,,Pagkain at gamot.
+Dialogue: 0,0:07:41.44,0:07:44.15,Default,,0,0,0,,Nagtatrabaho kami\Nsa isang transport company.
+Dialogue: 0,0:07:45.06,0:07:49.35,Default,,0,0,0,,Si Uraga naman ang kinuhang\Ndaemon user ng kompanya namin.
+Dialogue: 0,0:07:49.85,0:07:50.98,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:07:56.10,0:07:57.73,Default,,0,0,0,,Wow!
+Dialogue: 0,0:07:57.81,0:08:00.27,Default,,0,0,0,,Gusto mo bang umakyat dito?
+Dialogue: 0,0:08:00.81,0:08:01.77,Default,,0,0,0,,Puwede po ba?
+Dialogue: 0,0:08:01.85,0:08:03.10,Default,,0,0,0,,- Balloon.\N- Salamat!
+Dialogue: 0,0:08:27.48,0:08:28.40,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:08:34.85,0:08:36.60,Default,,0,0,0,,May kung ano sa labas.
+Dialogue: 0,0:08:37.10,0:08:38.10,Default,,0,0,0,,Mga daemon!
+Dialogue: 0,0:08:42.77,0:08:44.77,Default,,0,0,0,,- Baron, atakihin mo sila!\N- Balloon!
+Dialogue: 0,0:08:54.40,0:08:56.90,Default,,0,0,0,,Wag kang mag-alala,\Ndi namin sila inaatake sa vitals.
+Dialogue: 0,0:09:00.10,0:09:01.10,Default,,0,0,0,,Daemon!
+Dialogue: 0,0:09:02.44,0:09:03.32,Default,,0,0,0,,Anna!
+Dialogue: 0,0:09:12.81,0:09:15.94,Default,,0,0,0,,Wow. Magaling.
+Dialogue: 0,0:09:17.10,0:09:19.77,Default,,0,0,0,,Matalino at cute si Anna, di ba?
+Dialogue: 0,0:09:19.85,0:09:20.81,Default,,0,0,0,,Anna!
+Dialogue: 0,0:09:21.60,0:09:22.73,Default,,0,0,0,,Cute?
+Dialogue: 0,0:09:24.10,0:09:25.23,Default,,0,0,0,,Baka nga.
+Dialogue: 0,0:09:38.85,0:09:40.93,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:10:02.35,0:10:04.23,Default,,0,0,0,,May lumulutang na bangka.
+Dialogue: 0,0:10:04.73,0:10:06.48,Default,,0,0,0,,Zero-gravity daemons.
+Dialogue: 0,0:10:06.56,0:10:09.14,Default,,0,0,0,,Binabago nila ang buong paligid.
+Dialogue: 0,0:10:09.23,0:10:12.65,Default,,0,0,0,,Sinira nila ang mga daan\Npati riles ng tren.
+Dialogue: 0,0:10:13.85,0:10:15.23,Default,,0,0,0,,Papunta na kami.
+Dialogue: 0,0:10:24.94,0:10:25.86,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:29.06,0:10:31.39,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:43.56,0:10:44.44,Default,,0,0,0,,Uy.
+Dialogue: 0,0:10:44.98,0:10:46.65,Default,,0,0,0,,Saan ba talaga kayo papunta?
+Dialogue: 0,0:10:48.02,0:10:50.02,Default,,0,0,0,,May gusto akong iligtas.
+Dialogue: 0,0:10:52.06,0:10:54.39,Default,,0,0,0,,Ganoon ba? Parehas tayo.
+Dialogue: 0,0:10:55.06,0:10:56.85,Default,,0,0,0,,May gusto rin akong iligtas.
+Dialogue: 0,0:10:58.73,0:11:00.11,Default,,0,0,0,,Ang kapatid ko.
+Dialogue: 0,0:11:00.69,0:11:04.19,Default,,0,0,0,,Halos magkaedad kayo\Npero masama ang lagay niya.
+Dialogue: 0,0:11:05.35,0:11:08.27,Default,,0,0,0,,Nag-iipon ako\Npara makaalis ako sa trabahong ito.
+Dialogue: 0,0:11:08.85,0:11:12.89,Default,,0,0,0,,Nangako ako sa kaniyang\Nmagtatayo kami ng maliit na tindahan.
+Dialogue: 0,0:11:23.35,0:11:25.52,Default,,0,0,0,,EXTERMINATION REQUEST\NPABUYA: 150,000 YEN
+Dialogue: 0,0:11:25.60,0:11:28.06,Default,,0,0,0,,AGARANG PAGHULI\NPABUYA: 100 MILLION YEN
+Dialogue: 0,0:11:30.02,0:11:33.15,Default,,0,0,0,,Apat ang mga paa at puro mata ang katawan?
+Dialogue: 0,0:11:34.19,0:11:35.82,Default,,0,0,0,,Masarap ba, Anna?
+Dialogue: 0,0:11:40.31,0:11:41.89,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:11:48.98,0:11:50.06,Default,,0,0,0,,Ang sarap!
+Dialogue: 0,0:11:51.10,0:11:53.43,Default,,0,0,0,,Kumain ka pa. Marami kaming pagkain.
+Dialogue: 0,0:11:53.52,0:11:55.69,Default,,0,0,0,,Uy, Inou! Nasaan ang yelo?
+Dialogue: 0,0:11:56.35,0:11:58.27,Default,,0,0,0,,Pasensiya na, naubusan tayo.
+Dialogue: 0,0:11:58.77,0:12:00.60,Default,,0,0,0,,Naku naman?
+Dialogue: 0,0:12:00.69,0:12:06.61,Default,,0,0,0,,Gusto ko pa namang uminom ng whiskey\Nna may yelo pagkatapos magtrabaho!
+Dialogue: 0,0:12:06.69,0:12:08.48,Default,,0,0,0,,Paano ako iinom nito?
+Dialogue: 0,0:12:10.19,0:12:12.65,Default,,0,0,0,,Yelo 'kamo? Mayroon ka pa ba, Anna?
+Dialogue: 0,0:12:12.73,0:12:14.56,Default,,0,0,0,,- Anna!\N- Wow!
+Dialogue: 0,0:12:15.56,0:12:16.56,Default,,0,0,0,,Heto.
+Dialogue: 0,0:12:17.73,0:12:21.11,Default,,0,0,0,,Sobrang lamig. Ayos! Paano mo iyon nagawa?
+Dialogue: 0,0:12:21.60,0:12:24.81,Default,,0,0,0,,Nakakapagtago si Anna ng mga bagay.
+Dialogue: 0,0:12:24.90,0:12:28.07,Default,,0,0,0,,Galing sa freezer namin ang yelo.
+Dialogue: 0,0:12:29.73,0:12:31.06,Default,,0,0,0,,Ang sarap!
+Dialogue: 0,0:12:42.19,0:12:45.11,Default,,0,0,0,,- Mr. Takeda.\N- Bakit?
+Dialogue: 0,0:12:49.56,0:12:51.06,Default,,0,0,0,,May sasabihin ka ba?
+Dialogue: 0,0:12:52.98,0:12:57.61,Default,,0,0,0,,May malaking pabuya ang inaalok\Nsa mga miyembro ng Daemon Users Guild.
+Dialogue: 0,0:12:58.15,0:13:04.28,Default,,0,0,0,,Isandaang milyong yen para sa makakahuli\Nsa storage daemon na 'yon, patay o buhay.
+Dialogue: 0,0:13:05.69,0:13:09.40,Default,,0,0,0,,Storage daemon ba? 'Yong hawak ng bata?
+Dialogue: 0,0:13:09.48,0:13:11.23,Default,,0,0,0,,Bakit hindi natin kunin 'yon?
+Dialogue: 0,0:13:12.02,0:13:14.31,Default,,0,0,0,,May mga pangarap ako.
+Dialogue: 0,0:13:14.90,0:13:20.65,Default,,0,0,0,,Gusto kong makaipon saka magnegosyo.
+Dialogue: 0,0:13:21.19,0:13:26.77,Default,,0,0,0,,- Gusto ko ng maliit na tindahan.\N- Di puwede. Malapit siya sa bata.
+Dialogue: 0,0:13:26.85,0:13:28.73,Default,,0,0,0,,Wag nating gawin 'yon sa bata.
+Dialogue: 0,0:13:28.81,0:13:31.35,Default,,0,0,0,,Pero malaking pabuya ang makukuha natin!
+Dialogue: 0,0:13:31.94,0:13:33.65,Default,,0,0,0,,Kung may iba sanang paraan…
+Dialogue: 0,0:13:33.73,0:13:37.27,Default,,0,0,0,,Tiyak dahil sa pakikipaglaban mo\Nsa mga daemon,
+Dialogue: 0,0:13:38.02,0:13:41.10,Default,,0,0,0,,kaya wala ka na sa ayos mag-isip.
+Dialogue: 0,0:13:41.90,0:13:45.28,Default,,0,0,0,,Mapapagamot ko na\Nang kapatid ko sa halagang 'yon.
+Dialogue: 0,0:13:46.02,0:13:49.69,Default,,0,0,0,,Pero sa tingin mo ba\Nay matutuwa ang kapatid mo roon?
+Dialogue: 0,0:13:50.56,0:13:51.98,Default,,0,0,0,,Wala kang kuwenta.
+Dialogue: 0,0:13:55.94,0:13:58.94,Default,,0,0,0,,Akala ko, maiintindihan ako ni Mr. Takeda.
+Dialogue: 0,0:14:01.02,0:14:03.19,Default,,0,0,0,,Kung ganoon, wala akong magagawa.
+Dialogue: 0,0:14:05.44,0:14:06.94,Default,,0,0,0,,Baron, patayin mo siya!
+Dialogue: 0,0:14:07.02,0:14:07.98,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:14:23.44,0:14:24.73,Default,,0,0,0,,Nasaan si Mr. Takeda?
+Dialogue: 0,0:14:25.23,0:14:28.52,Default,,0,0,0,,Ewan ko. Nakita ko siyang papunta roon.
+Dialogue: 0,0:14:29.48,0:14:32.69,Default,,0,0,0,,Naligaw yata. Lasing kasi.
+Dialogue: 0,0:14:37.85,0:14:39.31,Default,,0,0,0,,- Kunin mo siya!\N- Balloon!
+Dialogue: 0,0:14:43.15,0:14:44.15,Default,,0,0,0,,Anna!
+Dialogue: 0,0:14:53.77,0:14:55.90,Default,,0,0,0,,Uraga, ano'ng ginagawa mo?
+Dialogue: 0,0:14:58.77,0:14:59.77,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:15:11.06,0:15:13.10,Default,,0,0,0,,- Baron!\N- Balloon!
+Dialogue: 0,0:15:53.15,0:15:54.86,Default,,0,0,0,,- Tirahin mo sila!\N- Balloon!
+Dialogue: 0,0:15:59.94,0:16:03.73,Default,,0,0,0,,Kaya mo bang itago 'yan, Anna?
+Dialogue: 0,0:16:03.81,0:16:04.73,Default,,0,0,0,,Anna!
+Dialogue: 0,0:16:05.40,0:16:06.48,Default,,0,0,0,,Nagawa mo.
+Dialogue: 0,0:16:06.56,0:16:07.98,Default,,0,0,0,,'Yong iba pa.
+Dialogue: 0,0:16:10.60,0:16:13.35,Default,,0,0,0,,Ano'ng gagawin nila? Wag mong sabihing…
+Dialogue: 0,0:16:32.77,0:16:33.90,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:16:37.85,0:16:38.85,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:16:39.90,0:16:40.90,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:16:53.48,0:16:55.31,Default,,0,0,0,,- Talon!\N- Anna!
+Dialogue: 0,0:17:13.10,0:17:15.60,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:17:15.69,0:17:18.48,Default,,0,0,0,,Nakatakas sila dahil sa 'yo!
+Dialogue: 0,0:17:19.10,0:17:20.48,Default,,0,0,0,,- Baron!\N- Balloon?
+Dialogue: 0,0:17:29.81,0:17:31.48,Default,,0,0,0,,Ayusin mo sa susunod.
+Dialogue: 0,0:17:31.98,0:17:34.02,Default,,0,0,0,,Humanap tayo ng ibang ruta.
+Dialogue: 0,0:17:37.94,0:17:38.94,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:17:47.73,0:17:49.23,Default,,0,0,0,,Ang lamig ngayong gabi.
+Dialogue: 0,0:17:50.81,0:17:52.85,Default,,0,0,0,,Gusto ko sanang magsindi ng apoy.
+Dialogue: 0,0:17:53.35,0:17:57.52,Default,,0,0,0,,Kaya lang di puwede\Nat baka makita nila tayo.
+Dialogue: 0,0:17:59.31,0:18:01.52,Default,,0,0,0,,Nasira ang collar mo.
+Dialogue: 0,0:18:02.06,0:18:05.44,Default,,0,0,0,,Pero sa tingin ko,\Ndi na natin kailangan 'yon.
+Dialogue: 0,0:18:10.10,0:18:11.31,Default,,0,0,0,,Tumahimik ka lang.
+Dialogue: 0,0:18:13.98,0:18:15.48,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:18:52.85,0:18:55.56,Default,,0,0,0,,Bakit ka kaya nila hinahabol?
+Dialogue: 0,0:18:57.27,0:18:59.27,Default,,0,0,0,,Alam ko na.
+Dialogue: 0,0:18:59.35,0:19:00.23,Default,,0,0,0,,Anna.
+Dialogue: 0,0:19:00.31,0:19:05.39,Default,,0,0,0,,Dahil nakita na nila\Nkung gaano ka ka-cute.
+Dialogue: 0,0:19:05.48,0:19:08.48,Default,,0,0,0,,Wala akong maisip na ibang dahilan.
+Dialogue: 0,0:19:10.94,0:19:11.94,Default,,0,0,0,,Yuko.
+Dialogue: 0,0:19:20.15,0:19:21.94,Default,,0,0,0,,Heto ang almusal mo, Baron.
+Dialogue: 0,0:19:22.02,0:19:23.06,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:19:29.90,0:19:30.90,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:19:36.27,0:19:37.56,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:19:38.35,0:19:41.23,Default,,0,0,0,,Tabi! Hindi ko makita!
+Dialogue: 0,0:19:43.56,0:19:45.23,Default,,0,0,0,,Umalis ka sa harapan ko.
+Dialogue: 0,0:19:45.98,0:19:52.02,Default,,0,0,0,,Alam mong nasusuka kaming mga tao\Npag nakakakita ng gaya ninyo.
+Dialogue: 0,0:19:55.65,0:19:58.32,Default,,0,0,0,,Ang bilis nila. Umikot tayo.
+Dialogue: 0,0:20:06.23,0:20:07.98,Default,,0,0,0,,Nandito sila! Sa kakahuyan!
+Dialogue: 0,0:20:09.60,0:20:10.52,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:20:10.60,0:20:11.48,Default,,0,0,0,,Patibong ito.
+Dialogue: 0,0:20:13.56,0:20:14.60,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:20:25.56,0:20:26.64,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:20:34.02,0:20:34.85,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:20:36.52,0:20:37.52,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:20:57.69,0:20:58.73,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:21:01.69,0:21:02.94,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:21:05.60,0:21:06.56,Default,,0,0,0,,Muntik na!
+Dialogue: 0,0:21:08.60,0:21:09.68,Default,,0,0,0,,Heto na siya!
+Dialogue: 0,0:21:23.19,0:21:24.77,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:21:35.73,0:21:36.73,Default,,0,0,0,,Anna…
+Dialogue: 0,0:24:18.77,0:24:21.31,Default,,0,0,0,,Tagapagsalin ng subtitle:\NLei Diane Dimaano

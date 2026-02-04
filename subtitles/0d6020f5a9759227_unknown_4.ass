@@ -1,0 +1,228 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:24.15,0:00:25.69,Default,,0,0,0,,Ini pun kosong.
+Dialogue: 0,0:00:29.77,0:00:33.15,Default,,0,0,0,,Mari kita cari di belakang.\NMungkin ada makanan di sana.
+Dialogue: 0,0:00:46.48,0:00:47.61,Default,,0,0,0,,Gelapnya.
+Dialogue: 0,0:00:49.10,0:00:49.93,Default,,0,0,0,,Anna!
+Dialogue: 0,0:00:50.44,0:00:51.61,Default,,0,0,0,,Terima kasih!
+Dialogue: 0,0:00:52.15,0:00:55.07,Default,,0,0,0,,Awak bukan saja comel, malah bijak.
+Dialogue: 0,0:00:55.73,0:00:58.02,Default,,0,0,0,,Seronoknya kalau saya kaya.
+Dialogue: 0,0:00:58.10,0:01:02.06,Default,,0,0,0,,Saya akan buat rantai kunci\Ndengan bentuk awak untuk semua orang.
+Dialogue: 0,0:01:02.15,0:01:03.57,Default,,0,0,0,,Jari!
+Dialogue: 0,0:02:42.40,0:02:43.23,Default,,0,0,0,,Anna!
+Dialogue: 0,0:02:45.77,0:02:46.60,Default,,0,0,0,,Lari!
+Dialogue: 0,0:02:47.60,0:02:51.39,Default,,0,0,0,,Awak nampak jari-jarinya?\NMacam mana ia potong kuku?
+Dialogue: 0,0:02:51.48,0:02:53.31,Default,,0,0,0,,Jari!
+Dialogue: 0,0:02:55.02,0:02:57.23,Default,,0,0,0,,Anna, boleh awak halang laluannya?
+Dialogue: 0,0:03:07.31,0:03:08.27,Default,,0,0,0,,Jari!
+Dialogue: 0,0:03:09.31,0:03:10.60,Default,,0,0,0,,Pintunya berkunci.
+Dialogue: 0,0:03:10.69,0:03:11.86,Default,,0,0,0,,Anna, tolong!
+Dialogue: 0,0:03:20.65,0:03:21.73,Default,,0,0,0,,Jari dah tersepit.
+Dialogue: 0,0:03:25.56,0:03:26.94,Default,,0,0,0,,Kita selamat.
+Dialogue: 0,0:03:44.40,0:03:49.15,Default,,0,0,0,,ZON BAHAYA DAEMON BERMULA DI SINI
+Dialogue: 0,0:03:59.98,0:04:01.15,Default,,0,0,0,,Anna!
+Dialogue: 0,0:04:08.56,0:04:12.35,Default,,0,0,0,,Mujur kita simpan api semalam.
+Dialogue: 0,0:04:14.19,0:04:15.98,Default,,0,0,0,,Barulah hangat.
+Dialogue: 0,0:04:19.90,0:04:23.03,Default,,0,0,0,,Bau awak macam rumah saya.
+Dialogue: 0,0:04:23.73,0:04:26.61,Default,,0,0,0,,Mungkin sebab awak simpan mak saya.
+Dialogue: 0,0:04:27.40,0:04:28.32,Default,,0,0,0,,Anna.
+Dialogue: 0,0:04:44.73,0:04:45.94,Default,,0,0,0,,Anna.
+Dialogue: 0,0:04:47.60,0:04:50.06,Default,,0,0,0,,Saya tubuhkan kelab peminat untuk awak.
+Dialogue: 0,0:05:02.44,0:05:05.77,Default,,0,0,0,,Kamu sesatkah? Di mana ibu bapa kamu?
+Dialogue: 0,0:05:06.65,0:05:09.19,Default,,0,0,0,,Daemon boleh bercakap?
+Dialogue: 0,0:05:09.69,0:05:11.86,Default,,0,0,0,,{\i1}Bertenang. Saya bercakap{\i0}\N{\i1}melalui relang leher.{\i0}
+Dialogue: 0,0:05:11.94,0:05:12.77,Default,,0,0,0,,Relang leher?
+Dialogue: 0,0:05:12.85,0:05:15.31,Default,,0,0,0,,{\i1}Relang leher ini ada kamera{\i0}\N{\i1}dan pembesar suara.{\i0}
+Dialogue: 0,0:05:15.81,0:05:17.06,Default,,0,0,0,,Siapa awak?
+Dialogue: 0,0:05:17.81,0:05:20.56,Default,,0,0,0,,{\i1}Saya nampak asap tadi.{\i0}\N{\i1}Jadi, saya datang periksa.{\i0}
+Dialogue: 0,0:05:21.15,0:05:24.15,Default,,0,0,0,,{\an8}{\i1}Ini daemon belon. Namanya Baron.{\i0}
+Dialogue: 0,0:05:24.23,0:05:25.36,Default,,0,0,0,,{\an8}Baron.
+Dialogue: 0,0:05:30.35,0:05:31.35,Default,,0,0,0,,{\an8}Tunggu!
+Dialogue: 0,0:05:44.44,0:05:46.07,Default,,0,0,0,,Besarnya trak.
+Dialogue: 0,0:05:50.90,0:05:52.73,Default,,0,0,0,,Maaf buat kamu terkejut.
+Dialogue: 0,0:05:53.94,0:05:55.77,Default,,0,0,0,,Awak yang bercakap tadi.
+Dialogue: 0,0:05:56.44,0:05:59.07,Default,,0,0,0,,Saya Uraga, pengguna daemon.
+Dialogue: 0,0:05:59.56,0:06:01.19,Default,,0,0,0,,Baron.
+Dialogue: 0,0:06:04.15,0:06:05.73,Default,,0,0,0,,Itu daemon awak?
+Dialogue: 0,0:06:05.81,0:06:08.14,Default,,0,0,0,,Hei, Uraga. Awak jumpa apa?
+Dialogue: 0,0:06:08.23,0:06:10.90,Default,,0,0,0,,Saya jumpa budak. Dia bermalam di sini.
+Dialogue: 0,0:06:12.02,0:06:13.23,Default,,0,0,0,,Budak?
+Dialogue: 0,0:06:13.73,0:06:17.11,Default,,0,0,0,,- Apa dia buat di tempat begini?\N- Dia sesatkah?
+Dialogue: 0,0:06:17.19,0:06:18.57,Default,,0,0,0,,Dia ada daemon!
+Dialogue: 0,0:06:19.15,0:06:21.78,Default,,0,0,0,,Budak, apa kamu buat di tempat sebegini?
+Dialogue: 0,0:06:22.31,0:06:25.19,Default,,0,0,0,,Saya dalam perjalanan ke suatu tempat.
+Dialogue: 0,0:06:25.27,0:06:26.44,Default,,0,0,0,,Perjalanan?
+Dialogue: 0,0:06:26.98,0:06:30.19,Default,,0,0,0,,Seorang diri?\NKamu akan dimakan daemon nanti!
+Dialogue: 0,0:06:30.27,0:06:33.02,Default,,0,0,0,,Senior, bertenanglah.
+Dialogue: 0,0:06:33.10,0:06:35.39,Default,,0,0,0,,Ikut kami. Kami tak boleh tinggalkan kamu.
+Dialogue: 0,0:06:36.23,0:06:37.27,Default,,0,0,0,,Tapi…
+Dialogue: 0,0:06:37.35,0:06:39.60,Default,,0,0,0,,Kamu menuju ke mana?
+Dialogue: 0,0:06:40.56,0:06:41.44,Default,,0,0,0,,Barat.
+Dialogue: 0,0:06:42.44,0:06:43.57,Default,,0,0,0,,Eloklah.
+Dialogue: 0,0:06:44.10,0:06:46.02,Default,,0,0,0,,Trak kami pun menuju ke barat.
+Dialogue: 0,0:06:47.98,0:06:49.77,Default,,0,0,0,,- Apa kita patut buat?\N- Anna.
+Dialogue: 0,0:06:49.85,0:06:51.39,Default,,0,0,0,,Cepat naik.
+Dialogue: 0,0:06:52.35,0:06:54.02,Default,,0,0,0,,Maaf kerana menyusahkan.
+Dialogue: 0,0:06:54.65,0:06:55.61,Default,,0,0,0,,Anna!
+Dialogue: 0,0:07:01.02,0:07:02.52,Default,,0,0,0,,Baron.
+Dialogue: 0,0:07:03.02,0:07:04.31,Default,,0,0,0,,- Baron!\N- Baron?
+Dialogue: 0,0:07:07.44,0:07:08.36,Default,,0,0,0,,Baron!
+Dialogue: 0,0:07:09.35,0:07:10.18,Default,,0,0,0,,Baron.
+Dialogue: 0,0:07:21.81,0:07:22.77,Default,,0,0,0,,Nak makan?
+Dialogue: 0,0:07:23.81,0:07:24.64,Default,,0,0,0,,Terima kasih.
+Dialogue: 0,0:07:26.98,0:07:29.44,Default,,0,0,0,,Sedapnya. Sedap sangat.
+Dialogue: 0,0:07:30.65,0:07:32.65,Default,,0,0,0,,Saya Inou. Selamat berkenalan.
+Dialogue: 0,0:07:33.23,0:07:35.11,Default,,0,0,0,,Pemandu kita ini En. Takeda.
+Dialogue: 0,0:07:35.65,0:07:38.48,Default,,0,0,0,,Trak ini bawa apa?
+Dialogue: 0,0:07:39.02,0:07:40.90,Default,,0,0,0,,{\i1}Makanan dan ubat.{\i0}
+Dialogue: 0,0:07:41.40,0:07:43.86,Default,,0,0,0,,{\i1}Kami bekerja untuk syarikat pengangkutan.{\i0}
+Dialogue: 0,0:07:45.06,0:07:49.35,Default,,0,0,0,,{\an8}{\i1}Di dek peninjau pula Uraga,{\i0}\N{\i1}pengguna daemon yang diupah syarikat kami.{\i0}
+Dialogue: 0,0:07:49.85,0:07:50.98,Default,,0,0,0,,Baron.
+Dialogue: 0,0:07:56.10,0:07:57.31,Default,,0,0,0,,Hebatnya!
+Dialogue: 0,0:07:57.81,0:08:00.27,Default,,0,0,0,,{\i1}Nak tengok pemandangan dari atas?{\i0}
+Dialogue: 0,0:08:00.81,0:08:01.77,Default,,0,0,0,,Bolehkah?
+Dialogue: 0,0:08:01.85,0:08:03.56,Default,,0,0,0,,- Baron.\N- Terima kasih!
+Dialogue: 0,0:08:34.85,0:08:36.35,Default,,0,0,0,,Ada sesuatu di luar sana.
+Dialogue: 0,0:08:37.10,0:08:38.14,Default,,0,0,0,,Daemon!
+Dialogue: 0,0:08:42.77,0:08:43.85,Default,,0,0,0,,Baron, tembak!
+Dialogue: 0,0:08:43.94,0:08:44.77,Default,,0,0,0,,Baron!
+Dialogue: 0,0:08:54.35,0:08:56.89,Default,,0,0,0,,Bertenang.\NKami tak serang titik pentingnya.
+Dialogue: 0,0:09:00.19,0:09:01.11,Default,,0,0,0,,Daemon!
+Dialogue: 0,0:09:02.44,0:09:03.32,Default,,0,0,0,,Anna!
+Dialogue: 0,0:09:12.77,0:09:15.94,Default,,0,0,0,,Wah, boleh tahan juga kamu.
+Dialogue: 0,0:09:17.06,0:09:19.73,Default,,0,0,0,,Anna saya bijak dan comel, bukan?
+Dialogue: 0,0:09:19.81,0:09:20.81,Default,,0,0,0,,Anna!
+Dialogue: 0,0:09:21.60,0:09:22.73,Default,,0,0,0,,Comel, ya?
+Dialogue: 0,0:09:24.15,0:09:25.23,Default,,0,0,0,,Rasanya begitulah.
+Dialogue: 0,0:09:38.85,0:09:40.93,Default,,0,0,0,,Baron!
+Dialogue: 0,0:10:02.35,0:10:04.23,Default,,0,0,0,,Kapal terapung di udara.
+Dialogue: 0,0:10:04.73,0:10:06.48,Default,,0,0,0,,{\i1}Daemon antigraviti.{\i0}
+Dialogue: 0,0:10:06.56,0:10:09.14,Default,,0,0,0,,Ia mengubah seluruh landskap.
+Dialogue: 0,0:10:09.23,0:10:12.77,Default,,0,0,0,,Jalan terangkat dari tanah.\NBegitu juga landasan kereta api.
+Dialogue: 0,0:10:13.85,0:10:15.23,Default,,0,0,0,,{\i1}Kita akan melaluinya.{\i0}
+Dialogue: 0,0:10:24.94,0:10:25.77,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:29.06,0:10:31.39,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:43.56,0:10:44.44,Default,,0,0,0,,Hei.
+Dialogue: 0,0:10:44.98,0:10:46.65,Default,,0,0,0,,Kamu nak ke mana sebenarnya?
+Dialogue: 0,0:10:47.98,0:10:50.02,Default,,0,0,0,,Saya nak selamatkan seseorang.
+Dialogue: 0,0:10:52.06,0:10:54.39,Default,,0,0,0,,Begitukah? Samalah.
+Dialogue: 0,0:10:55.02,0:10:56.85,Default,,0,0,0,,Saya pun nak selamatkan seseorang.
+Dialogue: 0,0:10:58.69,0:10:59.98,Default,,0,0,0,,Adik saya.
+Dialogue: 0,0:11:00.69,0:11:04.27,Default,,0,0,0,,Dia lebih kurang umur kamu,\Ntapi dia sakit.
+Dialogue: 0,0:11:05.27,0:11:08.27,Default,,0,0,0,,Saya simpan duit\Nuntuk berhenti kerja secepat mungkin.
+Dialogue: 0,0:11:08.85,0:11:12.89,Default,,0,0,0,,Saya dah janji dengan dia\Nuntuk buka kedai kecil bersama-sama.
+Dialogue: 0,0:11:23.35,0:11:25.31,Default,,0,0,0,,PERMINTAAN PENGHAPUSAN\NGANJARAN: 150,000 YEN
+Dialogue: 0,0:11:25.40,0:11:28.07,Default,,0,0,0,,PERMINTAAN PENANGKAPAN PENTING\NGANJARAN: 100 JUTA YEN
+Dialogue: 0,0:11:30.15,0:11:33.15,Default,,0,0,0,,Berkaki empat\Ndan ada mata di seluruh badan?
+Dialogue: 0,0:11:34.19,0:11:35.82,Default,,0,0,0,,Anna, sedap tak?
+Dialogue: 0,0:11:48.94,0:11:50.07,Default,,0,0,0,,Sedapnya!
+Dialogue: 0,0:11:51.10,0:11:53.43,Default,,0,0,0,,Ada banyak makanan. Makanlah puas-puas.
+Dialogue: 0,0:11:53.52,0:11:55.69,Default,,0,0,0,,Hei, Inou. Di mana ais?
+Dialogue: 0,0:11:56.35,0:11:58.27,Default,,0,0,0,,Maaf. Ais dah habis.
+Dialogue: 0,0:11:58.77,0:12:00.60,Default,,0,0,0,,Aduhai.
+Dialogue: 0,0:12:00.69,0:12:06.61,Default,,0,0,0,,Saya paling suka teguk wiski\Ndengan ais selepas habis waktu kerja.
+Dialogue: 0,0:12:06.69,0:12:08.32,Default,,0,0,0,,Saya tak boleh buat begitu?
+Dialogue: 0,0:12:10.27,0:12:12.65,Default,,0,0,0,,Ais? Anna, ada ais tak?
+Dialogue: 0,0:12:12.73,0:12:14.56,Default,,0,0,0,,- Anna!\N- Wah!
+Dialogue: 0,0:12:15.56,0:12:16.39,Default,,0,0,0,,Ini dia.
+Dialogue: 0,0:12:17.73,0:12:19.94,Default,,0,0,0,,Sejuknya! Hebat!
+Dialogue: 0,0:12:20.02,0:12:21.52,Default,,0,0,0,,Macam mana kamu buat?
+Dialogue: 0,0:12:21.60,0:12:24.81,Default,,0,0,0,,Anna boleh simpan barang.
+Dialogue: 0,0:12:24.90,0:12:28.07,Default,,0,0,0,,Ais itu daripada peti sejuk kami di rumah.
+Dialogue: 0,0:12:29.73,0:12:31.06,Default,,0,0,0,,Sedapnya!
+Dialogue: 0,0:12:42.19,0:12:43.19,Default,,0,0,0,,En. Takeda.
+Dialogue: 0,0:12:44.27,0:12:45.10,Default,,0,0,0,,Ada apa?
+Dialogue: 0,0:12:49.52,0:12:50.69,Default,,0,0,0,,Cakaplah cepat.
+Dialogue: 0,0:12:53.10,0:12:57.60,Default,,0,0,0,,Ada ganjaran besar\Nuntuk ahli Persatuan Pengguna Daemon.
+Dialogue: 0,0:12:58.23,0:13:00.23,Default,,0,0,0,,Ganjaran 100 juta yen
+Dialogue: 0,0:13:00.73,0:13:04.52,Default,,0,0,0,,untuk sesiapa yang tangkap\Ndaemon penyimpan itu, hidup atau mati.
+Dialogue: 0,0:13:05.69,0:13:09.40,Default,,0,0,0,,Daemon penyimpan? Daemon budak itu?
+Dialogue: 0,0:13:09.48,0:13:10.90,Default,,0,0,0,,Apa kata kita ambilnya?
+Dialogue: 0,0:13:12.02,0:13:14.31,Default,,0,0,0,,Saya ada impian.
+Dialogue: 0,0:13:14.85,0:13:17.81,Default,,0,0,0,,Saya nak simpan duit,\Nberhenti buat kerja ini
+Dialogue: 0,0:13:18.31,0:13:20.64,Default,,0,0,0,,dan buka kedai di mana-mana pekan.
+Dialogue: 0,0:13:21.23,0:13:22.65,Default,,0,0,0,,Kedai serbaneka kecil.
+Dialogue: 0,0:13:23.73,0:13:28.73,Default,,0,0,0,,Tak boleh. Budak itu menyayanginya.\NKita kejam jika kita pisahkan mereka.
+Dialogue: 0,0:13:28.81,0:13:30.98,Default,,0,0,0,,Tapi ganjarannya 100 juta yen!
+Dialogue: 0,0:13:31.90,0:13:33.65,Default,,0,0,0,,Kalau ada jalan lain…
+Dialogue: 0,0:13:33.73,0:13:37.36,Default,,0,0,0,,Disebabkan kau dah lama bersama daemon,
+Dialogue: 0,0:13:38.06,0:13:41.10,Default,,0,0,0,,kau dah tak dapat bezakan\Nperkara betul dan salah.
+Dialogue: 0,0:13:41.90,0:13:45.28,Default,,0,0,0,,Saya boleh cari penawar\Nuntuk adik saya dengan duit itu.
+Dialogue: 0,0:13:46.02,0:13:49.69,Default,,0,0,0,,Adik kau nak\Nkau bantu dia dengan cara sebegitu?
+Dialogue: 0,0:13:50.56,0:13:51.81,Default,,0,0,0,,Menyedihkan.
+Dialogue: 0,0:13:55.94,0:13:58.98,Default,,0,0,0,,Saya ingatkan awak akan faham, En Takeda.
+Dialogue: 0,0:14:01.06,0:14:03.19,Default,,0,0,0,,Nampaknya, saya tiada pilihan.
+Dialogue: 0,0:14:05.44,0:14:06.52,Default,,0,0,0,,Baron, serang dia!
+Dialogue: 0,0:14:07.02,0:14:07.98,Default,,0,0,0,,Baron!
+Dialogue: 0,0:14:23.44,0:14:24.73,Default,,0,0,0,,Di mana En. Takeda?
+Dialogue: 0,0:14:25.23,0:14:28.52,Default,,0,0,0,,Peliknya. Saya nampak dia\Nmenuju ke sini tadi.
+Dialogue: 0,0:14:29.48,0:14:32.77,Default,,0,0,0,,Mungkin dia sesat. Lagipun, dia mabuk.
+Dialogue: 0,0:14:37.65,0:14:39.11,Default,,0,0,0,,- Serang dia!\N- Baron!
+Dialogue: 0,0:14:43.15,0:14:43.98,Default,,0,0,0,,Anna!
+Dialogue: 0,0:14:53.77,0:14:55.90,Default,,0,0,0,,En. Uraga, apa yang awak buat?
+Dialogue: 0,0:14:58.77,0:15:00.10,Default,,0,0,0,,Baron!
+Dialogue: 0,0:15:11.06,0:15:11.98,Default,,0,0,0,,Baron!
+Dialogue: 0,0:15:12.06,0:15:13.02,Default,,0,0,0,,Baron!
+Dialogue: 0,0:15:53.15,0:15:54.86,Default,,0,0,0,,- Serang!\N- Baron!
+Dialogue: 0,0:15:59.94,0:16:03.73,Default,,0,0,0,,Anna, awak rasa awak boleh simpan itu?
+Dialogue: 0,0:16:03.81,0:16:04.73,Default,,0,0,0,,Anna!
+Dialogue: 0,0:16:05.40,0:16:06.48,Default,,0,0,0,,Awak berjaya.
+Dialogue: 0,0:16:06.56,0:16:07.98,Default,,0,0,0,,Simpan yang lain juga.
+Dialogue: 0,0:16:10.60,0:16:11.77,Default,,0,0,0,,{\i1}Apa mereka buat?{\i0}
+Dialogue: 0,0:16:12.35,0:16:13.18,Default,,0,0,0,,{\i1}Takkanlah?{\i0}
+Dialogue: 0,0:16:32.77,0:16:33.90,Default,,0,0,0,,Baron!
+Dialogue: 0,0:16:37.85,0:16:38.68,Default,,0,0,0,,Baron.
+Dialogue: 0,0:16:39.94,0:16:40.90,Default,,0,0,0,,Baron!
+Dialogue: 0,0:16:53.48,0:16:55.31,Default,,0,0,0,,- Lompat!\N- Anna!
+Dialogue: 0,0:17:15.65,0:17:18.53,Default,,0,0,0,,Mereka terlepas sebab kau!
+Dialogue: 0,0:17:19.10,0:17:20.48,Default,,0,0,0,,- Baron!\N- Baron?
+Dialogue: 0,0:17:29.81,0:17:31.39,Default,,0,0,0,,Jangan buat silap lagi.
+Dialogue: 0,0:17:31.98,0:17:34.15,Default,,0,0,0,,Kita cari jalan lain untuk ke seberang.
+Dialogue: 0,0:17:37.90,0:17:39.07,Default,,0,0,0,,Baron.
+Dialogue: 0,0:17:47.73,0:17:49.11,Default,,0,0,0,,Sejuknya malam ini.
+Dialogue: 0,0:17:50.81,0:17:53.19,Default,,0,0,0,,Saya memang nak nyalakan api.
+Dialogue: 0,0:17:53.27,0:17:57.52,Default,,0,0,0,,Namun, elok jangan.\NDia dapat kesan kita nanti.
+Dialogue: 0,0:17:59.40,0:18:01.53,Default,,0,0,0,,Relang leher awak dah rosak.
+Dialogue: 0,0:18:02.06,0:18:05.27,Default,,0,0,0,,Namun, kita tak perlukannya.
+Dialogue: 0,0:18:10.10,0:18:11.10,Default,,0,0,0,,Senyap.
+Dialogue: 0,0:18:13.98,0:18:15.48,Default,,0,0,0,,Baron.
+Dialogue: 0,0:18:52.85,0:18:55.56,Default,,0,0,0,,Kenapa semua orang buru awak?
+Dialogue: 0,0:18:57.27,0:18:59.27,Default,,0,0,0,,Saya tahu.
+Dialogue: 0,0:18:59.35,0:19:00.23,Default,,0,0,0,,Anna?
+Dialogue: 0,0:19:00.31,0:19:05.39,Default,,0,0,0,,Semua orang mahukan awak\Nsetelah melihat betapa comelnya awak.
+Dialogue: 0,0:19:05.48,0:19:08.48,Default,,0,0,0,,Pasti itulah sebabnya.
+Dialogue: 0,0:19:10.94,0:19:11.94,Default,,0,0,0,,Tunduk.
+Dialogue: 0,0:19:16.73,0:19:19.06,Default,,0,0,0,,{\an8}PADANG RUMPUT PAMPAS SENGOKUHARA
+Dialogue: 0,0:19:20.15,0:19:21.90,Default,,0,0,0,,Baron, ini sarapan kau.
+Dialogue: 0,0:19:21.98,0:19:23.06,Default,,0,0,0,,Baron!
+Dialogue: 0,0:19:29.90,0:19:30.90,Default,,0,0,0,,Baron.
+Dialogue: 0,0:19:36.27,0:19:37.56,Default,,0,0,0,,Baron.
+Dialogue: 0,0:19:38.35,0:19:41.31,Default,,0,0,0,,Ke tepi! Kau halang pandangan aku!
+Dialogue: 0,0:19:43.56,0:19:45.23,Default,,0,0,0,,Berambus.
+Dialogue: 0,0:19:45.98,0:19:52.11,Default,,0,0,0,,Kau pun tahu manusia rasa jijik\Ndengan daemon.
+Dialogue: 0,0:19:55.65,0:19:58.48,Default,,0,0,0,,Dia dah pun di depan kita.\NKita ikut jalan lain.
+Dialogue: 0,0:20:06.23,0:20:07.86,Default,,0,0,0,,Dah jumpa! Mereka di hutan.
+Dialogue: 0,0:20:09.52,0:20:10.48,Default,,0,0,0,,Baron!
+Dialogue: 0,0:20:10.56,0:20:11.48,Default,,0,0,0,,Ada perangkap!
+Dialogue: 0,0:20:13.56,0:20:14.56,Default,,0,0,0,,Baron!
+Dialogue: 0,0:20:25.48,0:20:26.65,Default,,0,0,0,,Baron.
+Dialogue: 0,0:20:33.98,0:20:34.98,Default,,0,0,0,,Baron.
+Dialogue: 0,0:20:36.52,0:20:37.52,Default,,0,0,0,,Baron.
+Dialogue: 0,0:20:57.65,0:20:59.32,Default,,0,0,0,,Baron!
+Dialogue: 0,0:21:01.69,0:21:03.73,Default,,0,0,0,,- Baron!\N- Anna!
+Dialogue: 0,0:21:05.60,0:21:06.77,Default,,0,0,0,,Mujur awak ada.
+Dialogue: 0,0:21:08.56,0:21:09.69,Default,,0,0,0,,Alamak! Dia datang!
+Dialogue: 0,0:21:23.19,0:21:24.77,Default,,0,0,0,,Baron!
+Dialogue: 0,0:21:35.73,0:21:36.73,Default,,0,0,0,,Anna.
+Dialogue: 0,0:24:20.77,0:24:23.15,Default,,0,0,0,,Terjemahan sari kata oleh Syahmi Sapperi

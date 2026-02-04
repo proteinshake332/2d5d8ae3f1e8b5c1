@@ -1,0 +1,58 @@
+# Subtitles for [Toonworld4all] My Daemon S01E02 1080p HEVC 10bit NF WEB-DL Multi Audio 5.1 ESub
+
+Language: eng
+Title: English (SDH)
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/af4167ea40e76449f44f9b2c14e072ee.ass
+Filename: daa852dc36f3d80c_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/419e96cf7b6c7947ab4e06d2bc0c79fa.ass
+Filename: f385c8608301ad75_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/d8e210362d0d02fd0f2eb601d8a42974.ass
+Filename: a8aa8c8c3a12d1c7_eng_2.ass
+
+--------------------------------------------------------------------------------
+
+Language: unknown
+Title: Filipino
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/6488c46f0993c16d42671a278163cec6.ass
+Filename: ebff462f479a9cf8_unknown_3.ass
+
+--------------------------------------------------------------------------------
+
+Language: unknown
+Title: Malay
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/42738916c3a44986fe3c250360698faf.ass
+Filename: 0d6020f5a9759227_unknown_4.ass
+
+--------------------------------------------------------------------------------
+
+Language: jpn
+Title: Japanese (Forced)
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/82d8d5e6921dab857b6e6585d163238a.ass
+Filename: 8213fb13805fd29d_jpn_5.ass
+
+--------------------------------------------------------------------------------
+
+Language: jpn
+Title: Japanese (SDH)
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/3abae94c2fbf3b326d8c7968190f52f2.ass
+Filename: f3fa4d60fd80ab28_jpn_6.ass
+
+--------------------------------------------------------------------------------
+

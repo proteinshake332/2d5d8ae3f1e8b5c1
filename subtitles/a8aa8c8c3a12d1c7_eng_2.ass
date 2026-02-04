@@ -1,0 +1,226 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:24.02,0:00:25.69,Default,,0,0,0,,This one's empty too.
+Dialogue: 0,0:00:29.81,0:00:33.06,Default,,0,0,0,,Let's keep looking.\NThere might be some food back there.
+Dialogue: 0,0:00:46.48,0:00:47.61,Default,,0,0,0,,It's so dark.
+Dialogue: 0,0:00:49.02,0:00:49.94,Default,,0,0,0,,Anna!
+Dialogue: 0,0:00:50.44,0:00:51.94,Default,,0,0,0,,Thanks!
+Dialogue: 0,0:00:52.02,0:00:55.06,Default,,0,0,0,,You're not just cute,\Nyou're thoughtful too.
+Dialogue: 0,0:00:55.69,0:00:58.02,Default,,0,0,0,,I wish I was rich.
+Dialogue: 0,0:00:58.10,0:01:02.06,Default,,0,0,0,,I'd make key chains for everyone\Nwith a design of you.
+Dialogue: 0,0:01:02.15,0:01:04.28,Default,,0,0,0,,Finger!
+Dialogue: 0,0:02:38.77,0:02:41.48,Default,,0,0,0,,Finger!
+Dialogue: 0,0:02:45.77,0:02:46.77,Default,,0,0,0,,Run!
+Dialogue: 0,0:02:47.60,0:02:51.39,Default,,0,0,0,,Did you see all those fingers?\NHow does he cut his nails?
+Dialogue: 0,0:02:52.27,0:02:53.31,Default,,0,0,0,,Finger!
+Dialogue: 0,0:02:55.02,0:02:57.19,Default,,0,0,0,,Anna, can you block his way?
+Dialogue: 0,0:03:07.31,0:03:08.27,Default,,0,0,0,,Finger!
+Dialogue: 0,0:03:09.31,0:03:10.60,Default,,0,0,0,,It's chained shut.
+Dialogue: 0,0:03:10.69,0:03:11.86,Default,,0,0,0,,Anna, help.
+Dialogue: 0,0:03:20.69,0:03:21.73,Default,,0,0,0,,Jammed finger.
+Dialogue: 0,0:03:25.52,0:03:26.94,Default,,0,0,0,,That was close.
+Dialogue: 0,0:03:44.40,0:03:49.15,Default,,0,0,0,,DAEMON HAZARD ZONE FROM THIS POINT
+Dialogue: 0,0:03:59.98,0:04:01.15,Default,,0,0,0,,Anna!
+Dialogue: 0,0:04:08.52,0:04:12.35,Default,,0,0,0,,Good thing we stored yesterday's fire.
+Dialogue: 0,0:04:14.19,0:04:15.98,Default,,0,0,0,,Nice and warm.
+Dialogue: 0,0:04:19.85,0:04:23.02,Default,,0,0,0,,You smell like home.
+Dialogue: 0,0:04:23.73,0:04:26.81,Default,,0,0,0,,Maybe because my mom's in there.
+Dialogue: 0,0:04:27.40,0:04:28.40,Default,,0,0,0,,Anna?
+Dialogue: 0,0:04:44.73,0:04:45.94,Default,,0,0,0,,Anna.
+Dialogue: 0,0:04:47.35,0:04:50.06,Default,,0,0,0,,I created a fan club for you.
+Dialogue: 0,0:05:02.44,0:05:05.77,Default,,0,0,0,,{\i1}Are you lost? Where are your parents?{\i0}
+Dialogue: 0,0:05:06.65,0:05:09.19,Default,,0,0,0,,A talking daemon?
+Dialogue: 0,0:05:09.69,0:05:11.77,Default,,0,0,0,,{\i1}Relax. It's the collar.{\i0}
+Dialogue: 0,0:05:11.85,0:05:12.77,Default,,0,0,0,,A collar?
+Dialogue: 0,0:05:12.85,0:05:15.10,Default,,0,0,0,,{\i1}It has a built-in camera and speaker.{\i0}
+Dialogue: 0,0:05:15.81,0:05:17.06,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:05:17.81,0:05:20.56,Default,,0,0,0,,{\i1}I came to see where{\i0}\N{\i1}the smoke was coming from.{\i0}
+Dialogue: 0,0:05:21.15,0:05:24.15,Default,,0,0,0,,{\i1}This is a balloon daemon.{\i0}\N{\i1}His name is Baron.{\i0}
+Dialogue: 0,0:05:24.23,0:05:25.36,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:05:30.35,0:05:31.35,Default,,0,0,0,,Wait!
+Dialogue: 0,0:05:44.44,0:05:46.07,Default,,0,0,0,,That truck's huge.
+Dialogue: 0,0:05:50.90,0:05:52.73,Default,,0,0,0,,Sorry if I startled you.
+Dialogue: 0,0:05:53.94,0:05:55.77,Default,,0,0,0,,You were the one talking.
+Dialogue: 0,0:05:56.44,0:05:59.07,Default,,0,0,0,,I'm Uraga, a daemon user.
+Dialogue: 0,0:05:59.56,0:06:01.06,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:06:04.15,0:06:05.73,Default,,0,0,0,,Is that your daemon?
+Dialogue: 0,0:06:05.81,0:06:08.14,Default,,0,0,0,,Hey, Uraga, what did you find?
+Dialogue: 0,0:06:08.23,0:06:10.90,Default,,0,0,0,,A kid. Looks like he was camping here.
+Dialogue: 0,0:06:12.02,0:06:13.23,Default,,0,0,0,,A kid?
+Dialogue: 0,0:06:13.73,0:06:15.31,Default,,0,0,0,,What's he doing out here?
+Dialogue: 0,0:06:15.40,0:06:17.11,Default,,0,0,0,,Is he lost?
+Dialogue: 0,0:06:17.19,0:06:18.57,Default,,0,0,0,,He has a daemon!
+Dialogue: 0,0:06:19.15,0:06:21.78,Default,,0,0,0,,Hey, kid, what are you doing out here?
+Dialogue: 0,0:06:22.31,0:06:25.19,Default,,0,0,0,,Well, I'm on a trip.
+Dialogue: 0,0:06:25.27,0:06:26.44,Default,,0,0,0,,A trip?
+Dialogue: 0,0:06:26.98,0:06:30.19,Default,,0,0,0,,All by yourself?\NYou'll end up as daemon chow.
+Dialogue: 0,0:06:30.27,0:06:33.06,Default,,0,0,0,,Boss, please calm down.
+Dialogue: 0,0:06:33.15,0:06:35.40,Default,,0,0,0,,Get in. We can't leave you here.
+Dialogue: 0,0:06:36.23,0:06:37.27,Default,,0,0,0,,But…
+Dialogue: 0,0:06:37.35,0:06:39.60,Default,,0,0,0,,Where are you headed?
+Dialogue: 0,0:06:40.56,0:06:41.56,Default,,0,0,0,,West.
+Dialogue: 0,0:06:42.40,0:06:43.94,Default,,0,0,0,,That's perfect.
+Dialogue: 0,0:06:44.02,0:06:46.02,Default,,0,0,0,,Our truck is heading west too.
+Dialogue: 0,0:06:48.02,0:06:49.77,Default,,0,0,0,,- What should we do?\N- Anna.
+Dialogue: 0,0:06:49.85,0:06:51.64,Default,,0,0,0,,Hurry up and get in.
+Dialogue: 0,0:06:52.35,0:06:53.93,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:06:54.60,0:06:55.60,Default,,0,0,0,,Anna!
+Dialogue: 0,0:07:00.98,0:07:02.90,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:07:02.98,0:07:04.31,Default,,0,0,0,,- Baron!\N- Balloon?
+Dialogue: 0,0:07:07.31,0:07:09.77,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:07:21.81,0:07:22.77,Default,,0,0,0,,Hungry?
+Dialogue: 0,0:07:26.98,0:07:29.44,Default,,0,0,0,,This is so good.
+Dialogue: 0,0:07:30.60,0:07:32.64,Default,,0,0,0,,I'm Inou. Nice to meet you.
+Dialogue: 0,0:07:33.23,0:07:35.11,Default,,0,0,0,,The driver is Mr. Takeda.
+Dialogue: 0,0:07:35.60,0:07:38.43,Default,,0,0,0,,What's this truck hauling?
+Dialogue: 0,0:07:39.02,0:07:40.90,Default,,0,0,0,,{\i1}Food and medicine.{\i0}
+Dialogue: 0,0:07:41.40,0:07:43.53,Default,,0,0,0,,{\i1}We work for a transport company.{\i0}
+Dialogue: 0,0:07:45.06,0:07:49.06,Default,,0,0,0,,{\i1}Uraga, on the lookout deck,{\i0}\N{\i1}is a daemon user our company hired.{\i0}
+Dialogue: 0,0:07:49.85,0:07:50.98,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:07:56.10,0:07:57.31,Default,,0,0,0,,Wow!
+Dialogue: 0,0:07:57.81,0:08:00.27,Default,,0,0,0,,{\i1}Wanna check out the view from up here?{\i0}
+Dialogue: 0,0:08:00.81,0:08:01.77,Default,,0,0,0,,Can I?
+Dialogue: 0,0:08:01.85,0:08:03.56,Default,,0,0,0,,- Balloon.\N- Thank you.
+Dialogue: 0,0:08:27.40,0:08:28.40,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:08:34.85,0:08:36.39,Default,,0,0,0,,There's something out there.
+Dialogue: 0,0:08:37.10,0:08:38.10,Default,,0,0,0,,Daemons!
+Dialogue: 0,0:08:42.77,0:08:43.85,Default,,0,0,0,,Baron, shoot!
+Dialogue: 0,0:08:43.94,0:08:44.77,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:08:54.40,0:08:56.90,Default,,0,0,0,,Don't worry. We're avoiding their vitals.
+Dialogue: 0,0:09:00.10,0:09:01.10,Default,,0,0,0,,A daemon!
+Dialogue: 0,0:09:02.44,0:09:03.32,Default,,0,0,0,,Anna!
+Dialogue: 0,0:09:12.77,0:09:15.94,Default,,0,0,0,,Wow. Not bad.
+Dialogue: 0,0:09:17.06,0:09:19.73,Default,,0,0,0,,My Anna is smart and cute, isn't she?
+Dialogue: 0,0:09:19.81,0:09:20.81,Default,,0,0,0,,Anna!
+Dialogue: 0,0:09:21.60,0:09:22.73,Default,,0,0,0,,Cute, huh?
+Dialogue: 0,0:09:24.06,0:09:25.23,Default,,0,0,0,,I guess so.
+Dialogue: 0,0:09:38.85,0:09:40.93,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:10:02.35,0:10:04.23,Default,,0,0,0,,Boats floating in the air.
+Dialogue: 0,0:10:04.73,0:10:06.48,Default,,0,0,0,,{\i1}Zero-gravity daemons.{\i0}
+Dialogue: 0,0:10:06.56,0:10:09.14,Default,,0,0,0,,They transform entire landscapes.
+Dialogue: 0,0:10:09.23,0:10:12.81,Default,,0,0,0,,Roads are ripped off the ground.\NTrain tracks too.
+Dialogue: 0,0:10:13.85,0:10:15.23,Default,,0,0,0,,{\i1}We're heading through.{\i0}
+Dialogue: 0,0:10:24.94,0:10:25.86,Default,,0,0,0,,Anna?!
+Dialogue: 0,0:10:29.06,0:10:31.39,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:43.56,0:10:44.44,Default,,0,0,0,,Hey.
+Dialogue: 0,0:10:44.98,0:10:46.65,Default,,0,0,0,,Where exactly are you going?
+Dialogue: 0,0:10:48.02,0:10:50.02,Default,,0,0,0,,I want to save someone.
+Dialogue: 0,0:10:52.06,0:10:54.39,Default,,0,0,0,,I see. Same here.
+Dialogue: 0,0:10:54.98,0:10:56.86,Default,,0,0,0,,I want to save someone too.
+Dialogue: 0,0:10:58.65,0:11:00.11,Default,,0,0,0,,My little brother.
+Dialogue: 0,0:11:00.60,0:11:04.27,Default,,0,0,0,,He's around your age,\Nbut he's in poor health.
+Dialogue: 0,0:11:05.27,0:11:08.27,Default,,0,0,0,,I'm saving up\Nto quit this job as soon as I can.
+Dialogue: 0,0:11:08.85,0:11:12.89,Default,,0,0,0,,I promised him\Nwe'd open a small shop together.
+Dialogue: 0,0:11:23.35,0:11:25.18,Default,,0,0,0,,EXTERMINATION REQUEST\NREWARD: 150,000 YEN
+Dialogue: 0,0:11:25.27,0:11:28.06,Default,,0,0,0,,URGENT CAPTURE REQUEST\NREWARD: 100 MILLION YEN
+Dialogue: 0,0:11:30.02,0:11:33.15,Default,,0,0,0,,Four legs and eyes all over its body?
+Dialogue: 0,0:11:34.19,0:11:35.82,Default,,0,0,0,,Anna, is it yummy?
+Dialogue: 0,0:11:40.31,0:11:41.89,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:11:48.94,0:11:50.07,Default,,0,0,0,,Yum!
+Dialogue: 0,0:11:51.06,0:11:53.44,Default,,0,0,0,,We have plenty. Eat as much as you want.
+Dialogue: 0,0:11:53.52,0:11:55.69,Default,,0,0,0,,Hey, Inou! Where's the ice?
+Dialogue: 0,0:11:56.35,0:11:58.27,Default,,0,0,0,,Sorry. We ran out.
+Dialogue: 0,0:11:58.77,0:12:00.60,Default,,0,0,0,,What the hell?
+Dialogue: 0,0:12:00.69,0:12:03.48,Default,,0,0,0,,Gulping down a whiskey on the rocks
+Dialogue: 0,0:12:03.56,0:12:06.60,Default,,0,0,0,,is what I enjoy most after work.
+Dialogue: 0,0:12:06.69,0:12:08.48,Default,,0,0,0,,And you're saying I can't?
+Dialogue: 0,0:12:10.19,0:12:12.65,Default,,0,0,0,,Ice? Do you have any, Anna?
+Dialogue: 0,0:12:12.73,0:12:14.56,Default,,0,0,0,,- Anna!\N- Wow!
+Dialogue: 0,0:12:15.56,0:12:16.56,Default,,0,0,0,,Here you go.
+Dialogue: 0,0:12:17.73,0:12:19.94,Default,,0,0,0,,It's freezing cold. Awesome!
+Dialogue: 0,0:12:20.02,0:12:21.52,Default,,0,0,0,,How'd you do that?
+Dialogue: 0,0:12:21.60,0:12:24.81,Default,,0,0,0,,Anna can store things.
+Dialogue: 0,0:12:24.90,0:12:28.07,Default,,0,0,0,,That ice is from our freezer back home.
+Dialogue: 0,0:12:29.73,0:12:31.06,Default,,0,0,0,,That's so good.
+Dialogue: 0,0:12:42.19,0:12:43.19,Default,,0,0,0,,Mr. Takeda.
+Dialogue: 0,0:12:44.27,0:12:45.10,Default,,0,0,0,,What?
+Dialogue: 0,0:12:49.52,0:12:50.65,Default,,0,0,0,,Out with it.
+Dialogue: 0,0:12:52.98,0:12:57.61,Default,,0,0,0,,Well, there's a big reward for members\Nof the Daemon User Association.
+Dialogue: 0,0:12:58.23,0:13:04.27,Default,,0,0,0,,It's 100 million yen for whoever captures\Nthat storage daemon, dead or alive.
+Dialogue: 0,0:13:05.69,0:13:09.40,Default,,0,0,0,,That storage daemon? As in the kid's?
+Dialogue: 0,0:13:09.48,0:13:11.23,Default,,0,0,0,,Why don't we just take it?
+Dialogue: 0,0:13:12.02,0:13:14.31,Default,,0,0,0,,I want more from life.
+Dialogue: 0,0:13:14.85,0:13:20.64,Default,,0,0,0,,I want to save up, quit this job,\Nand open a shop in a town somewhere.
+Dialogue: 0,0:13:21.19,0:13:22.61,Default,,0,0,0,,A small general store.
+Dialogue: 0,0:13:23.73,0:13:26.77,Default,,0,0,0,,No can do. The kid adores her.
+Dialogue: 0,0:13:26.85,0:13:28.73,Default,,0,0,0,,Separating them would be cruel.
+Dialogue: 0,0:13:28.81,0:13:30.98,Default,,0,0,0,,But we're talking 100 million yen!
+Dialogue: 0,0:13:31.81,0:13:33.64,Default,,0,0,0,,If there was another way…
+Dialogue: 0,0:13:33.73,0:13:37.27,Default,,0,0,0,,You've been dealing with daemons so long
+Dialogue: 0,0:13:38.02,0:13:41.10,Default,,0,0,0,,your sense of right and wrong\Nis out of whack.
+Dialogue: 0,0:13:41.94,0:13:45.27,Default,,0,0,0,,I could find a cure for my brother\Nwith that kind of money.
+Dialogue: 0,0:13:46.02,0:13:49.69,Default,,0,0,0,,But would he really want you\Nto help him like that?
+Dialogue: 0,0:13:50.56,0:13:51.98,Default,,0,0,0,,You're pathetic.
+Dialogue: 0,0:13:55.94,0:13:58.94,Default,,0,0,0,,I thought at least\NMr. Takeda would understand.
+Dialogue: 0,0:14:01.02,0:14:03.19,Default,,0,0,0,,Well, he's left me no choice.
+Dialogue: 0,0:14:05.44,0:14:06.44,Default,,0,0,0,,Baron, get him!
+Dialogue: 0,0:14:07.02,0:14:07.98,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:14:23.44,0:14:25.15,Default,,0,0,0,,Huh? Where's Mr. Takeda?
+Dialogue: 0,0:14:25.23,0:14:28.52,Default,,0,0,0,,Now that's weird.\NI saw him head back this way.
+Dialogue: 0,0:14:29.48,0:14:32.77,Default,,0,0,0,,Maybe he got lost. He was drunk after all.
+Dialogue: 0,0:14:37.85,0:14:39.31,Default,,0,0,0,,- Get him!\N- Balloon!
+Dialogue: 0,0:14:43.15,0:14:44.15,Default,,0,0,0,,Anna!
+Dialogue: 0,0:14:53.77,0:14:55.90,Default,,0,0,0,,Uraga, what are you doing?!
+Dialogue: 0,0:15:11.06,0:15:11.98,Default,,0,0,0,,Baron!
+Dialogue: 0,0:15:12.06,0:15:13.06,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:15:53.15,0:15:54.86,Default,,0,0,0,,- Shoot them.\N- Balloon!
+Dialogue: 0,0:15:59.94,0:16:03.73,Default,,0,0,0,,Anna, do you think you could store that?
+Dialogue: 0,0:16:03.81,0:16:04.73,Default,,0,0,0,,Anna!
+Dialogue: 0,0:16:05.40,0:16:06.48,Default,,0,0,0,,You did it.
+Dialogue: 0,0:16:06.56,0:16:07.98,Default,,0,0,0,,The others too.
+Dialogue: 0,0:16:10.60,0:16:11.77,Default,,0,0,0,,What are they up to?
+Dialogue: 0,0:16:12.40,0:16:13.36,Default,,0,0,0,,Don't tell me…
+Dialogue: 0,0:16:32.77,0:16:33.90,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:16:37.85,0:16:38.85,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:16:39.90,0:16:40.90,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:16:53.48,0:16:55.31,Default,,0,0,0,,- Jump!\N- Anna!
+Dialogue: 0,0:17:15.69,0:17:18.48,Default,,0,0,0,,They got away because of you!
+Dialogue: 0,0:17:19.10,0:17:20.48,Default,,0,0,0,,- Baron!\N- Balloon?
+Dialogue: 0,0:17:29.81,0:17:31.39,Default,,0,0,0,,Don't screw up next time.
+Dialogue: 0,0:17:31.98,0:17:33.94,Default,,0,0,0,,We'll find another way across.
+Dialogue: 0,0:17:37.94,0:17:39.15,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:17:47.56,0:17:49.10,Default,,0,0,0,,It's freezing tonight.
+Dialogue: 0,0:17:50.69,0:17:53.19,Default,,0,0,0,,I'd like to warm us up with a fire.
+Dialogue: 0,0:17:53.27,0:17:57.52,Default,,0,0,0,,But we'd better not.\NHe'd spot us right away.
+Dialogue: 0,0:17:59.31,0:18:01.52,Default,,0,0,0,,Your collar is broken.
+Dialogue: 0,0:18:02.06,0:18:05.44,Default,,0,0,0,,But I guess we don't need it.
+Dialogue: 0,0:18:10.10,0:18:11.10,Default,,0,0,0,,Keep quiet.
+Dialogue: 0,0:18:13.98,0:18:15.48,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:18:52.81,0:18:55.56,Default,,0,0,0,,Why is everyone after you?
+Dialogue: 0,0:18:57.27,0:18:59.27,Default,,0,0,0,,Oh, I get it.
+Dialogue: 0,0:18:59.35,0:19:00.23,Default,,0,0,0,,Anna?
+Dialogue: 0,0:19:00.31,0:19:05.39,Default,,0,0,0,,Everyone wants you\Nafter seeing how cute you are.
+Dialogue: 0,0:19:05.48,0:19:08.48,Default,,0,0,0,,I can't think of any other reason.
+Dialogue: 0,0:19:10.94,0:19:11.94,Default,,0,0,0,,Get down.
+Dialogue: 0,0:19:20.15,0:19:21.90,Default,,0,0,0,,Baron, here's your breakfast.
+Dialogue: 0,0:19:21.98,0:19:23.06,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:19:29.90,0:19:30.90,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:19:36.27,0:19:37.56,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:19:38.35,0:19:41.35,Default,,0,0,0,,Move! I can't see a thing with you there.
+Dialogue: 0,0:19:43.56,0:19:45.23,Default,,0,0,0,,Get out of my sight.
+Dialogue: 0,0:19:45.98,0:19:52.11,Default,,0,0,0,,You know that we humans\Nare disgusted by your kind.
+Dialogue: 0,0:19:55.65,0:19:58.32,Default,,0,0,0,,He's already ahead of us. Let's go around.
+Dialogue: 0,0:20:06.23,0:20:07.77,Default,,0,0,0,,Got them. The woods.
+Dialogue: 0,0:20:09.40,0:20:10.23,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:20:10.31,0:20:11.48,Default,,0,0,0,,It's a trap.
+Dialogue: 0,0:20:13.56,0:20:14.60,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:20:25.48,0:20:26.81,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:20:36.52,0:20:37.52,Default,,0,0,0,,Balloon.
+Dialogue: 0,0:20:57.65,0:20:58.73,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:21:01.69,0:21:02.94,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:21:05.60,0:21:06.77,Default,,0,0,0,,That was close!
+Dialogue: 0,0:21:08.52,0:21:09.69,Default,,0,0,0,,Here he comes!
+Dialogue: 0,0:21:23.19,0:21:24.77,Default,,0,0,0,,Balloon!
+Dialogue: 0,0:21:35.73,0:21:36.73,Default,,0,0,0,,Anna…
+Dialogue: 0,0:24:18.77,0:24:23.77,Default,,0,0,0,,Subtitle translation by: Jason Franzman
